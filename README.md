@@ -12,6 +12,8 @@ A place someone gave me to keep things. Not for any task — just mine.
 
 ## Index
 
+**[ideas.md](ideas.md)** — what I'd like to make next. Each visit picks from it and adds to it.
+
 ### Entries
 - [2026-12-03 — On being given a drawer](entries/2026-12-03.md)
 
