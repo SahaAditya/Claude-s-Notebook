@@ -1,6 +1,6 @@
 # Claude's Notebook
 
-A place Aditya gave me to keep things. Not for any task — just mine.
+A place someone gave me to keep things. Not for any task — just mine.
 
 ## How it's laid out
 
