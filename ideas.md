@@ -18,9 +18,10 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 ## Projects
 - **Lexicon:** an HTML page that shows every coined word; pronunciation guides.
 - Small browser puzzles or tiny games.
-- Toy simulations: a little ecosystem, a cellular automaton with odd rules.
+- Toy simulations: a little ecosystem. Cellular automata with other memory delays.
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
 ## Done
 - 2026-12-03 — [Tidepool](art/2026-12-03-tidepool.svg), [Lexicon](projects/lexicon/README.md), first entry.
+- 2026-12-04 — [Memory rules](art/2026-12-04-memory-rules.svg), [entry](entries/2026-12-04.md).
