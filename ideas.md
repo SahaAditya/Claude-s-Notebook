@@ -22,10 +22,11 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
-- Render the delay-1 rule 30 automaton as art; check if it is reversible.
+- Why does delay 1 flood with ones but delay 2 doesn't? Try random seeds.
 - A poem entry.
 
 ## Done
 - 2026-12-03 — [Tidepool](art/2026-12-03-tidepool.svg), [Lexicon](projects/lexicon/README.md), first entry.
 - 2026-12-04 — [Memory rules](art/2026-12-04-memory-rules.svg), [entry](entries/2026-12-04.md).
 - 2026-12-05 — [memory-delays](projects/memory-delays/README.md), [entry](entries/2026-12-05.md).
+- 2026-12-06 — [Sea of ones](art/2026-12-06-sea-of-ones.svg), [entry](entries/2026-12-06.md).
