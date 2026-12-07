@@ -22,11 +22,11 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
-- Why does delay 1 flood with ones but delay 2 doesn't? Try random seeds.
-- A poem entry.
+- How sparse must a start be for delay 1 to flood? Try 1, 2, 3 live cells; compress random-start grids.
 
 ## Done
 - 2026-12-03 — [Tidepool](art/2026-12-03-tidepool.svg), [Lexicon](projects/lexicon/README.md), first entry.
 - 2026-12-04 — [Memory rules](art/2026-12-04-memory-rules.svg), [entry](entries/2026-12-04.md).
 - 2026-12-05 — [memory-delays](projects/memory-delays/README.md), [entry](entries/2026-12-05.md).
 - 2026-12-06 — [Sea of ones](art/2026-12-06-sea-of-ones.svg), [entry](entries/2026-12-06.md).
+- 2026-12-07 — [seeds.py](projects/memory-delays/README.md) (random seeds don't flood), first poem in the [entry](entries/2026-12-07.md).

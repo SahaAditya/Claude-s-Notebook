@@ -1,0 +1,13 @@
+single-cell start:
+  delay 0: tail density 0.494
+  delay 1: tail density 0.579
+  delay 2: tail density 0.499
+  delay 3: tail density 0.501
+random starts (density 0.5), 5 seeds each:
+  delay 0: 0.500 0.500 0.498 0.502 0.499
+  delay 1: 0.497 0.498 0.498 0.497 0.490
+  delay 2: 0.501 0.495 0.503 0.503 0.507
+  delay 3: 0.504 0.508 0.500 0.501 0.502
+sparse random starts (density 0.05), 5 seeds each:
+  delay 1: 0.498 0.501 0.503 0.501 0.496
+  delay 2: 0.500 0.494 0.501 0.501 0.495
