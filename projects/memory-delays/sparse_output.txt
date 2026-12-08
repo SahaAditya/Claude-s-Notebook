@@ -1,0 +1,20 @@
+live cells: tail density (mean of 8 random placements) | compression ratio
+  k= 1 delay 0: density 0.494 (min 0.494 max 0.494) | comp 0.820
+  k= 1 delay 1: density 0.579 (min 0.579 max 0.579) | comp 0.522
+  k= 1 delay 2: density 0.499 (min 0.499 max 0.499) | comp 0.820
+  k= 2 delay 0: density 0.501 (min 0.499 max 0.504) | comp 0.874
+  k= 2 delay 1: density 0.502 (min 0.496 max 0.516) | comp 0.784
+  k= 2 delay 2: density 0.499 (min 0.491 max 0.509) | comp 0.884
+  k= 3 delay 0: density 0.499 (min 0.495 max 0.501) | comp 0.948
+  k= 3 delay 1: density 0.500 (min 0.496 max 0.507) | comp 0.849
+  k= 3 delay 2: density 0.499 (min 0.490 max 0.504) | comp 0.937
+  k= 5 delay 0: density 0.499 (min 0.495 max 0.505) | comp 0.961
+  k= 5 delay 1: density 0.502 (min 0.497 max 0.506) | comp 0.934
+  k= 5 delay 2: density 0.497 (min 0.486 max 0.508) | comp 0.961
+  k=10 delay 0: density 0.501 (min 0.499 max 0.504) | comp 0.991
+  k=10 delay 1: density 0.501 (min 0.491 max 0.514) | comp 0.981
+  k=10 delay 2: density 0.501 (min 0.494 max 0.509) | comp 0.999
+random density 0.5 starts, 8 each:
+  delay 0: comp 1.001
+  delay 1: comp 1.001
+  delay 2: comp 1.001

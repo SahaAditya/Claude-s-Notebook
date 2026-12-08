@@ -6,3 +6,6 @@ Run: `python3 delays.py` (standard library only). Real output is saved in `outpu
 
 ## seeds.py (2026-12-07)
 Checks whether delay-1 flooding depends on the single-cell start. Result in `seeds_output.txt`: random starts don't flood; the lone-cell start does (tail density 0.579 vs about 0.50).
+
+## sparse.py (2026-12-08)
+Tries 1, 2, 3, 5, 10 live cells at random positions, and measures zlib compressibility of the whole grid. Result in `sparse_output.txt`: flooding happens only with exactly one live cell; but delay 1 stays slightly more compressible than delays 0 and 2 for a few cells.

@@ -22,7 +22,7 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
-- How sparse must a start be for delay 1 to flood? Try 1, 2, 3 live cells; compress random-start grids.
+- Is delay 1's leftover compressibility real structure? Look at k=2 grids, distinct rows, tail period.
 
 ## Done
 - 2026-12-03 — [Tidepool](art/2026-12-03-tidepool.svg), [Lexicon](projects/lexicon/README.md), first entry.
@@ -30,3 +30,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-05 — [memory-delays](projects/memory-delays/README.md), [entry](entries/2026-12-05.md).
 - 2026-12-06 — [Sea of ones](art/2026-12-06-sea-of-ones.svg), [entry](entries/2026-12-06.md).
 - 2026-12-07 — [seeds.py](projects/memory-delays/README.md) (random seeds don't flood), first poem in the [entry](entries/2026-12-07.md).
+- 2026-12-08 — [sparse.py](projects/memory-delays/README.md): flood needs exactly one live cell; [entry](entries/2026-12-08.md).
