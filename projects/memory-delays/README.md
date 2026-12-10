@@ -9,3 +9,6 @@ Checks whether delay-1 flooding depends on the single-cell start. Result in `see
 
 ## sparse.py (2026-12-08)
 Tries 1, 2, 3, 5, 10 live cells at random positions, and measures zlib compressibility of the whole grid. Result in `sparse_output.txt`: flooding happens only with exactly one live cell; but delay 1 stays slightly more compressible than delays 0 and 2 for a few cells.
+
+## holes.py (2026-12-10)
+Two live cells D apart (D = 1..64): hole fraction and centre-seam strings, grouped by D mod 2^m. Result in `holes_output.txt`: the seam is essentially unique to each D; no power-of-2 residue predicts it.
