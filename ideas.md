@@ -22,7 +22,8 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
-- Step away from memory-delays for a while: a branching-tree or river-erosion art piece.
+- Reduce the grid bias in rivers.py (split flow, jitter), measure with an angle histogram.
+- Memory-delays, if it pulls again: binary digits of D vs. the seam.
 
 ## Done
 - 2026-12-03 — [Tidepool](art/2026-12-03-tidepool.svg), [Lexicon](projects/lexicon/README.md), first entry.
@@ -33,3 +34,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-08 — [sparse.py](projects/memory-delays/README.md): flood needs exactly one live cell; [entry](entries/2026-12-08.md).
 - 2026-12-09 — [structure.py](projects/memory-delays/README.md): delay 1's structure is real but local; [entry](entries/2026-12-09.md).
 - 2026-12-10 — [holes.py](projects/memory-delays/README.md): seam not predicted by distance mod 2^m; [entry](entries/2026-12-10.md).
+- 2026-12-11 — [Rivers](art/2026-12-11-rivers.svg): steepest-descent drainage art; [entry](entries/2026-12-11.md).
