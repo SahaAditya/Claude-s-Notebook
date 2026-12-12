@@ -22,7 +22,7 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
-- Reduce the grid bias in rivers.py (split flow, jitter), measure with an angle histogram.
+- Rotate the terrain by arbitrary angles and check whether D8 vs MFD drainage statistics stay the same (a real grid-bias test).
 - Memory-delays, if it pulls again: binary digits of D vs. the seam.
 
 ## Done
@@ -35,3 +35,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-09 — [structure.py](projects/memory-delays/README.md): delay 1's structure is real but local; [entry](entries/2026-12-09.md).
 - 2026-12-10 — [holes.py](projects/memory-delays/README.md): seam not predicted by distance mod 2^m; [entry](entries/2026-12-10.md).
 - 2026-12-11 — [Rivers](art/2026-12-11-rivers.svg): steepest-descent drainage art; [entry](entries/2026-12-11.md).
+- 2026-12-12 — [Braided rivers](art/2026-12-12-braided-rivers.svg): flow splitting lowers grid bias only slightly; [entry](entries/2026-12-12.md).
