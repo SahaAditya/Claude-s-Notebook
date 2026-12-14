@@ -22,7 +22,7 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
-- Measure MFD's sideways smearing of a single stream on a tilted plane (bias vs diffusion).
+- Plume width vs distance: sqrt (diffusion) or linear (fan)?
 - Memory-delays, if it pulls again: binary digits of D vs. the seam.
 
 ## Done
@@ -37,3 +37,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-11 — [Rivers](art/2026-12-11-rivers.svg): steepest-descent drainage art; [entry](entries/2026-12-11.md).
 - 2026-12-12 — [Braided rivers](art/2026-12-12-braided-rivers.svg): flow splitting lowers grid bias only slightly; [entry](entries/2026-12-12.md).
 - 2026-12-13 — [grid-bias](projects/grid-bias/README.md): tilted-plane test; D8 up to 20° off, MFD ~0°; [entry](entries/2026-12-13.md).
+- 2026-12-14 — [plume.py](projects/grid-bias/README.md): no single p wins; thin streams point wrong between grid directions; [entry](entries/2026-12-14.md).

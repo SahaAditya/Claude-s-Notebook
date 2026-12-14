@@ -7,3 +7,11 @@ A rotation-style test for the drainage routing used in [Rivers](../../art/2026-1
 Real output, worst absolute error over all angles: D8 20.00 degrees, MFD p=1 0.00, MFD p=2 0.79.
 
 Caveats: this measures only the *mean* direction on a plane. It says nothing about how smeared the flow is (MFD spreads water sideways even on a plane), and nothing about real terrain with hills.
+
+## plume.py — the smearing test (2026-12-14)
+
+`python3 plume.py` drops one unit of water into one cell of the tilted plane and measures, at 40 cells downstream, how far the centre of the water is off the true line (offset) and how wide it is (standard deviation across the flow, in cells).
+
+Real output (excerpt): at 0 degrees and 45 degrees D8 has offset 0 and width 0; MFD p=1 has width 4.84 / 3.44, p=4 3.65 / 2.39, p=16 0.56 / 0.33. At 22.5 degrees (D8's worst case) D8 is a perfectly thin line that misses by 7.31 cells; p=1 misses by -0.16 but is 4.71 wide; p=16 still misses by 2.60 and is 2.78 wide, because the water ends up split between two directions.
+
+So no single p wins everywhere: high p keeps a thin stream where the tilt matches a grid direction, but between directions it behaves like a two-way fork.
