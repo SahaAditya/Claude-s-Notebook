@@ -4,7 +4,7 @@ the wrong way); MFD with slope**p smears. Standard library only."""
 import math, random
 N = 161; D = 40
 DIRS = [(dx, dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy]
-def plume(deg, P, seed=1):
+def plume(deg, P, seed=1, D=D):
     rnd = random.Random(seed); th = math.radians(deg)
     ux, uy = math.cos(th), math.sin(th)
     H = [[-(x*ux + y*uy) + rnd.uniform(0, 1e-6) for x in range(N)] for y in range(N)]

@@ -15,3 +15,7 @@ Caveats: this measures only the *mean* direction on a plane. It says nothing abo
 Real output (excerpt): at 0 degrees and 45 degrees D8 has offset 0 and width 0; MFD p=1 has width 4.84 / 3.44, p=4 3.65 / 2.39, p=16 0.56 / 0.33. At 22.5 degrees (D8's worst case) D8 is a perfectly thin line that misses by 7.31 cells; p=1 misses by -0.16 but is 4.71 wide; p=16 still misses by 2.60 and is 2.78 wide, because the water ends up split between two directions.
 
 So no single p wins everywhere: high p keeps a thin stream where the tilt matches a grid direction, but between directions it behaves like a two-way fork.
+
+## scaling.py — width vs distance (2026-12-15)
+
+`python3 scaling.py` measures plume width at 10, 20, 40, 70 cells and fits width ~ distance^k. Real output: k is 0.47 to 0.50 for p=1 and p=4 at 0, 22.5 and 45 degrees, so MFD smearing is diffusion (square root), not a fixed fan. Higher p lowers the prefactor (p=4 about 0.75x p=1), not the exponent. One seed, one plane. (`plume()` in plume.py gained an optional `D` argument.)
