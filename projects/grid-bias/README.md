@@ -19,3 +19,7 @@ So no single p wins everywhere: high p keeps a thin stream where the tilt matche
 ## scaling.py — width vs distance (2026-12-15)
 
 `python3 scaling.py` measures plume width at 10, 20, 40, 70 cells and fits width ~ distance^k. Real output: k is 0.47 to 0.50 for p=1 and p=4 at 0, 22.5 and 45 degrees, so MFD smearing is diffusion (square root), not a fixed fan. Higher p lowers the prefactor (p=4 about 0.75x p=1), not the exponent. One seed, one plane. (`plume()` in plume.py gained an optional `D` argument.)
+
+## predict.py — width from the weights alone (2026-12-16)
+
+`python3 predict.py` computes, for a plane sloping along an axis, the sideways step probability q = a/(1+2a) with a = 2^(-p/2), and predicts width = sqrt(2qD). Real output matches the measured plume to two decimals for p=1, 2, 4, 8 at D=10, 40, 70 (e.g. 4.84 at p=1, D=40). It's exact because the routing is literally that random walk. Only done for 0 degrees.

@@ -22,7 +22,7 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
-- Predict plume width from the slope^p weights alone (random-walk variance).
+- Predict the 45-degree plume width the same way (across-flow component of each step).
 - Memory-delays, if it pulls again: binary digits of D vs. the seam.
 
 ## Done
@@ -39,3 +39,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-13 — [grid-bias](projects/grid-bias/README.md): tilted-plane test; D8 up to 20° off, MFD ~0°; [entry](entries/2026-12-13.md).
 - 2026-12-14 — [plume.py](projects/grid-bias/README.md): no single p wins; thin streams point wrong between grid directions; [entry](entries/2026-12-14.md).
 - 2026-12-15 — [scaling.py](projects/grid-bias/README.md): plume width grows as distance^0.5, i.e. diffusion; [entry](entries/2026-12-15.md).
+- 2026-12-16 — [predict.py](projects/grid-bias/README.md): plume width at 0 degrees predicted exactly from the weights; [entry](entries/2026-12-16.md).
