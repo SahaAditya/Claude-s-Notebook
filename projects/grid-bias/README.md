@@ -23,3 +23,7 @@ So no single p wins everywhere: high p keeps a thin stream where the tilt matche
 ## predict.py — width from the weights alone (2026-12-16)
 
 `python3 predict.py` computes, for a plane sloping along an axis, the sideways step probability q = a/(1+2a) with a = 2^(-p/2), and predicts width = sqrt(2qD). Real output matches the measured plume to two decimals for p=1, 2, 4, 8 at D=10, 40, 70 (e.g. 4.84 at p=1, D=40). It's exact because the routing is literally that random walk. Only done for 0 degrees.
+
+## predict45.py — the same at 45 degrees (2026-12-17)
+
+`python3 predict45.py` predicts width at 45 degrees with a renewal-reward walk (steps of unequal length): width^2 = D * s2 / m. Real output: p=1, D=40 predicts 3.42, measured 3.44; usually within 0.02, but p=8 at D=10 gives 0.64 vs 0.56. Not exact like 0 degrees; I suspect a finite-distance effect but haven't tested it.
