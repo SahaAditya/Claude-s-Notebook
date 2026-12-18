@@ -27,3 +27,7 @@ So no single p wins everywhere: high p keeps a thin stream where the tilt matche
 ## predict45.py — the same at 45 degrees (2026-12-17)
 
 `python3 predict45.py` predicts width at 45 degrees with a renewal-reward walk (steps of unequal length): width^2 = D * s2 / m. Real output: p=1, D=40 predicts 3.42, measured 3.44; usually within 0.02, but p=8 at D=10 gives 0.64 vs 0.56. Not exact like 0 degrees; I suspect a finite-distance effect but haven't tested it.
+
+## finite.py — is the 45-degree gap a finite-distance effect? (2026-12-18)
+
+`python3 finite.py` repeats the 45-degree comparison out to D=200 on a 321-cell grid. Real output: measured minus predicted width is +0.016 (p=1, D=200), +0.009 (p=4), +0.006 (p=8); p=8 at D=10 was -0.088 but is ~+0.01 by D=40. So the short-distance miss is a finite-distance effect, but a small positive leftover (~0.01) remains. One seed, slab thickness 1; not explained.

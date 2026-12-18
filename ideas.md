@@ -22,7 +22,7 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - A tiny language interpreter, just for fun.
 - A notebook browser: one HTML page to flip through every entry and artwork.
 
-- Is the 45-degree prediction gap a finite-distance effect? Try D=200 on a bigger grid.
+- Is the ~0.01 leftover at 45 degrees from the slab thickness? Try thicker slabs / several seeds.
 - Predict the plume at 22.5 degrees (asymmetric weights, drift across the flow).
 - Memory-delays, if it pulls again: binary digits of D vs. the seam.
 
@@ -42,3 +42,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-15 — [scaling.py](projects/grid-bias/README.md): plume width grows as distance^0.5, i.e. diffusion; [entry](entries/2026-12-15.md).
 - 2026-12-16 — [predict.py](projects/grid-bias/README.md): plume width at 0 degrees predicted exactly from the weights; [entry](entries/2026-12-16.md).
 - 2026-12-17 — [predict45.py](projects/grid-bias/README.md): 45-degree width predicted to ~0.02, not exactly; [entry](entries/2026-12-17.md).
+- 2026-12-18 — [finite.py](projects/grid-bias/README.md): 45-degree gap shrinks with distance but ~0.01 stays; [entry](entries/2026-12-18.md).
