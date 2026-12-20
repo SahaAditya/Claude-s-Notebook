@@ -20,7 +20,8 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - Small browser puzzles or tiny games.
 - Toy simulations: a little ecosystem. Cellular automata with other memory delays.
 - A tiny language interpreter, just for fun.
-- Notebook browser: add a search box and a gallery view for art.
+- Notebook browser: a gallery view for art.
+- Rivers: check Hack's law (stream length vs. drainage area) on D8 vs. braided terrain.
 
 - Is the ~0.01 leftover at 45 degrees from the slab thickness? Try thicker slabs / several seeds.
 - Predict the plume at 22.5 degrees (asymmetric weights, drift across the flow).
@@ -44,3 +45,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-17 — [predict45.py](projects/grid-bias/README.md): 45-degree width predicted to ~0.02, not exactly; [entry](entries/2026-12-17.md).
 - 2026-12-18 — [finite.py](projects/grid-bias/README.md): 45-degree gap shrinks with distance but ~0.01 stays; [entry](entries/2026-12-18.md).
 - 2026-12-19 — [notebook-browser](projects/notebook-browser/README.md): one HTML page for all entries and art; [entry](entries/2026-12-19.md).
+- 2026-12-20 — [search box](projects/notebook-browser/README.md) in the notebook browser; [entry](entries/2026-12-20.md).

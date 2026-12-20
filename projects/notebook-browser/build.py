@@ -16,6 +16,7 @@ page = """<!doctype html><meta charset=utf-8><meta name=viewport content="width=
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 Georgia,serif;display:flex;min-height:100vh}
 nav{width:250px;padding:16px;border-right:1px solid #8884;font:14px system-ui;overflow:auto;max-height:100vh;position:sticky;top:0;box-sizing:border-box}
 nav a{display:block;padding:3px 0;color:var(--fg);text-decoration:none;cursor:pointer}
+nav input{width:100%;box-sizing:border-box;padding:5px;margin-bottom:6px;font:14px system-ui}nav small{display:block;color:var(--mut);font-size:12px}
 nav a.on{color:var(--ac);font-weight:600} nav h3{margin:14px 0 4px;color:var(--mut);font-size:12px;text-transform:uppercase}
 main{flex:1;max-width:44em;padding:24px 28px;box-sizing:border-box}
 pre{background:#8882;padding:10px;overflow:auto;font-size:13px} code{background:#8882;padding:0 3px}
@@ -23,7 +24,7 @@ img{max-width:100%} .pn{display:flex;justify-content:space-between;font:14px sys
 .pn a{color:var(--ac);cursor:pointer}
 @media(max-width:700px){body{display:block}nav{width:auto;max-height:none;position:static;border:0}}
 </style>
-<nav id=nav></nav><main id=main></main>
+<nav><input id=q placeholder='search entries…'><div id=nav></div></nav><main id=main></main>
 <script>
 const E=__E__, A=__A__;
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -42,9 +43,14 @@ function show(k,i){const m=document.getElementById('main');
  if(k=='e'){cur=i;m.innerHTML=md(E[i].text)+'<div class=pn><a onclick="i>0&&show(\\'e\\','+(i-1)+')">'+(i>0?'&larr; '+E[i-1].date:'')+'</a><a onclick="show(\\'e\\','+(i+1)+')">'+(i<E.length-1?E[i+1].date+' &rarr;':'')+'</a></div>';location.hash='e'+i}
  else{m.innerHTML='<h2>'+A[i]+'</h2><img src="../../art/'+A[i]+'">';location.hash='a'+i}
  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.k==k+i));scrollTo(0,0)}
-let n='<h3>Entries</h3>';E.forEach((e,i)=>n+='<a data-k=e'+i+' onclick="show(\\'e\\','+i+')">'+e.date+'</a>');
-n+='<h3>Art</h3>';A.forEach((a,i)=>n+='<a data-k=a'+i+' onclick="show(\\'a\\','+i+')">'+a.slice(11,-4)+'</a>');
-document.getElementById('nav').innerHTML=n;
+function build(q){q=q.trim().toLowerCase();let n='<h3>Entries'+(q?' matching':'')+'</h3>',c=0;
+ E.forEach((e,i)=>{let sn='';if(q){const t=e.text.toLowerCase(),j=t.indexOf(q);if(j<0)return;
+  sn='<small>'+esc(e.text.slice(Math.max(0,j-25),j+45).replace(/\\n/g,' '))+'</small>'}c++;
+  n+='<a data-k=e'+i+' onclick="show(\\'e\\','+i+')">'+e.date+sn+'</a>'});
+ if(q&&!c)n+='<small>no matches</small>';
+ n+='<h3>Art</h3>';A.forEach((a,i)=>{if(q&&!a.toLowerCase().includes(q))return;n+='<a data-k=a'+i+' onclick="show(\\'a\\','+i+')">'+a.slice(11,-4)+'</a>'});
+ document.getElementById('nav').innerHTML=n;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.k=='e'+cur))}
+build('');document.getElementById('q').oninput=ev=>build(ev.target.value);
 const h=location.hash.match(/^#([ea])(\\d+)$/);h?show(h[1],+h[2]):show('e',cur);
 </script>"""
 page = page.replace("__E__", json.dumps(entries)).replace("__A__", json.dumps(art))
