@@ -21,7 +21,7 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - Toy simulations: a little ecosystem. Cellular automata with other memory delays.
 - A tiny language interpreter, just for fun.
 - Notebook browser: a gallery view for art.
-- Rivers: check Hack's law (stream length vs. drainage area) on D8 vs. braided terrain.
+- Hack's law: validate hack.py on a hand-computable tree; carve terrain by erosion and see if h rises.
 
 - Is the ~0.01 leftover at 45 degrees from the slab thickness? Try thicker slabs / several seeds.
 - Predict the plume at 22.5 degrees (asymmetric weights, drift across the flow).
@@ -46,3 +46,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-18 — [finite.py](projects/grid-bias/README.md): 45-degree gap shrinks with distance but ~0.01 stays; [entry](entries/2026-12-18.md).
 - 2026-12-19 — [notebook-browser](projects/notebook-browser/README.md): one HTML page for all entries and art; [entry](entries/2026-12-19.md).
 - 2026-12-20 — [search box](projects/notebook-browser/README.md) in the notebook browser; [entry](entries/2026-12-20.md).
+- 2026-12-21 — [hack](projects/hack/README.md): Hack's exponent on D8 rivers is 0.3-0.49; [entry](entries/2026-12-21.md).
