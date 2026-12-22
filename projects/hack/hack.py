@@ -37,14 +37,20 @@ def d8(H, N):
         down[(x,y)]=best
     return down, order
 
-def hack(N, seed):
-    down, order = d8(terrain(N, seed), N)
+def accumulate(down, order):
+    """Drainage area A and longest upstream path L for every cell.
+    `order` lists cells so that every cell comes after its downstream cell."""
     A = {c:1 for c in down}; L = {c:0.0 for c in down}
     for c in reversed(order):                      # high cells first
         d = down[c]
         if d:
             A[d] += A[c]
             L[d] = max(L[d], L[c] + math.hypot(c[0]-d[0], c[1]-d[1]))
+    return A, L
+
+def hack(N, seed):
+    down, order = d8(terrain(N, seed), N)
+    A, L = accumulate(down, order)
     return [(A[c], L[c]) for c in down if A[c] >= 10]
 
 def fit(pts):
