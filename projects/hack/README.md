@@ -9,3 +9,7 @@ Real output (200x200 grid, five seeds): h is 0.42-0.49 using all cells with A >=
 ## Validation (2026-12-22)
 
 `python3 validate.py` checks the bookkeeping on cases computable by hand (the accumulation was split out of `hack()` into `accumulate()`; `hack.py`'s output is unchanged): a chain (A = n-x, L = n-1-x), a comb of spine plus teeth (A = (n-x)(m+1), L = n-1-x+m), and a diagonal chain (steps of sqrt 2). All pass. `fit()` returns exactly 0.5000 and 0.8000 on L+1 = A^0.5 and A^0.8. Side finding: because `fit` regresses log(L+1), data that is exactly L = A^0.5 would be reported as 0.4709, a small downward bias of about 0.03 (not enough to explain 0.3). So the low exponents are not a counting bug. Erosion-carved terrain is still untried.
+
+## Erosion (2026-12-23)
+
+`python3 erode.py 100 200` carves the same terrain with implicit stream-power erosion (lowering by K*sqrt(A)*slope plus uniform uplift, border fixed), then re-measures. Real output on 100x100, seeds 1-3: h(A>=10) goes from 0.45-0.50 to 0.51-0.53 after 60 steps and 0.58-0.60 after 200; h(A>=100) from 0.25-0.29 to 0.42-0.52 after 200. Still rising at 200 steps; one rule, small grid, so a statement about this toy only.
