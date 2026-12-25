@@ -13,3 +13,7 @@ Real output (200x200 grid, five seeds): h is 0.42-0.49 using all cells with A >=
 ## Erosion (2026-12-23)
 
 `python3 erode.py 100 200` carves the same terrain with implicit stream-power erosion (lowering by K*sqrt(A)*slope plus uniform uplift, border fixed), then re-measures. Real output on 100x100, seeds 1-3: h(A>=10) goes from 0.45-0.50 to 0.51-0.53 after 60 steps and 0.58-0.60 after 200; h(A>=100) from 0.25-0.29 to 0.42-0.52 after 200. Still rising at 200 steps; one rule, small grid, so a statement about this toy only.
+
+## Long erosion (2026-12-25)
+
+`python3 trajectory.py 100 0 100 200 400 800 1200` erodes one terrain in chunks and measures after each. Real output, h(A>=10): rises from ~0.45-0.50 to a peak of 0.58-0.60 near step 200, then relaxes to 0.55-0.57 by step 1200 (all three seeds). h(A>=100) keeps creeping up and ends at 0.45-0.52. One rule, one grid size, three seeds; takes about 4 minutes.

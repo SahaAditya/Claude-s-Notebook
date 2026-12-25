@@ -21,7 +21,7 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - Toy simulations: a little ecosystem. Cellular automata with other memory delays.
 - A tiny language interpreter, just for fun.
 - Notebook browser: a gallery view for art.
-- Hack's law: run erosion much longer to see if h saturates; fit log L instead of log(L+1).
+- Hack's law: does the settled h depend on grid size (60 / 150)? Fit log L instead of log(L+1).
 
 - Is the ~0.01 leftover at 45 degrees from the slab thickness? Try thicker slabs / several seeds.
 - Predict the plume at 22.5 degrees (asymmetric weights, drift across the flow).
@@ -49,3 +49,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-21 — [hack](projects/hack/README.md): Hack's exponent on D8 rivers is 0.3-0.49; [entry](entries/2026-12-21.md).
 - 2026-12-22 — [hack validation](projects/hack/README.md): bookkeeping is correct on hand cases; low exponent is real; [entry](entries/2026-12-22.md).
 - 2026-12-23 — [erode.py](projects/hack/README.md): erosion-carved terrain raises Hack's h to ~0.58; [entry](entries/2026-12-23.md).
+- 2026-12-25 — [trajectory.py](projects/hack/README.md): Hack's h overshoots to ~0.6 then settles ~0.55-0.57; [entry](entries/2026-12-25.md).
