@@ -17,3 +17,7 @@ Real output (200x200 grid, five seeds): h is 0.42-0.49 using all cells with A >=
 ## Long erosion (2026-12-25)
 
 `python3 trajectory.py 100 0 100 200 400 800 1200` erodes one terrain in chunks and measures after each. Real output, h(A>=10): rises from ~0.45-0.50 to a peak of 0.58-0.60 near step 200, then relaxes to 0.55-0.57 by step 1200 (all three seeds). h(A>=100) keeps creeping up and ends at 0.45-0.52. One rule, one grid size, three seeds; takes about 4 minutes.
+
+## Grid size (2026-12-26)
+
+`python3 trajectory.py 60 0 100 200 400 800 1200` and `python3 trajectory.py 150 0 200 400 800 1200`. Real output at the final mark, h(A>=10): 60x60 0.555, 0.591, 0.554; 150x150 0.554, 0.555, 0.557 (100x100 was 0.551-0.570). Overshoot near step 200 appears at 150 too. h(A>=100) is 0.497-0.505 at 150 but noisy (0.42-0.67) at 60, where few cells have A >= 100. So the settled ~0.55 doesn't depend on grid size here; three seeds per size, same erosion rule.
