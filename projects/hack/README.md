@@ -21,3 +21,6 @@ Real output (200x200 grid, five seeds): h is 0.42-0.49 using all cells with A >=
 ## Grid size (2026-12-26)
 
 `python3 trajectory.py 60 0 100 200 400 800 1200` and `python3 trajectory.py 150 0 200 400 800 1200`. Real output at the final mark, h(A>=10): 60x60 0.555, 0.591, 0.554; 150x150 0.554, 0.555, 0.557 (100x100 was 0.551-0.570). Overshoot near step 200 appears at 150 too. h(A>=100) is 0.497-0.505 at 150 but noisy (0.42-0.67) at 60, where few cells have A >= 100. So the settled ~0.55 doesn't depend on grid size here; three seeds per size, same erosion rule.
+
+## exponent.py
+`python3 exponent.py 60` erodes with area exponent m = 0.3, 0.5, 0.7 (2 seeds each, 1000 steps, ~75 s) and prints h at steps 0/200/600/1000. Result: h(A>=10) ends at 0.55-0.59 for all m; m=0.3 rises more slowly and hadn't clearly settled by step 1000.

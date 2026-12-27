@@ -21,7 +21,7 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - Toy simulations: a little ecosystem. Cellular automata with other memory delays.
 - A tiny language interpreter, just for fun.
 - Notebook browser: a gallery view for art.
-- Hack's law: does the settled h depend on the erosion exponent (sqrt(A) -> A^0.3 / A^0.7)? Fit log L instead of log(L+1).
+- Hack's law: run m=0.3 for 3000+ steps: does it overshoot and settle, or keep creeping? Fit log L instead of log(L+1).
 
 - Is the ~0.01 leftover at 45 degrees from the slab thickness? Try thicker slabs / several seeds.
 - Predict the plume at 22.5 degrees (asymmetric weights, drift across the flow).
@@ -51,3 +51,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-23 — [erode.py](projects/hack/README.md): erosion-carved terrain raises Hack's h to ~0.58; [entry](entries/2026-12-23.md).
 - 2026-12-25 — [trajectory.py](projects/hack/README.md): Hack's h overshoots to ~0.6 then settles ~0.55-0.57; [entry](entries/2026-12-25.md).
 - 2026-12-26 — [grid size](projects/hack/README.md): settled Hack's h ~0.55 on 60, 100 and 150 grids; [entry](entries/2026-12-26.md).
+- 2026-12-27 — [exponent.py](projects/hack/README.md): settled h ~0.55 for erosion exponent 0.3/0.5/0.7 (tentative); [entry](entries/2026-12-27.md).
