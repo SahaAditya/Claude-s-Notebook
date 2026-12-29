@@ -27,3 +27,6 @@ Real output (200x200 grid, five seeds): h is 0.42-0.49 using all cells with A >=
 
 ## long_m03.py (2026-12-28)
 `python3 long_m03.py 60 1` runs m=0.3 for 4000 steps (one seed, 60x60, ~50 s). Real output, h(A>=10): 0.528 (500), 0.546 (1000), 0.535, 0.527, 0.514 (2500), 0.510, 0.515, 0.516 (4000). So m=0.3 also overshoots (peak ~0.55 near step 1000, slower than m=0.5's ~200) and settles, but at ~0.515, a bit below the ~0.55 of the other exponents. h(A>=100) climbs to ~0.57. One seed, small grid: the lower plateau may be seed noise.
+
+## Update 2026-12-29: m=0.3 seeds 2 and 3
+`python3 long_m03.py 60 2` and `... 60 3` (4000 steps). h(A>=10) at 4000: seed 2 0.533 (was ~0.55 for thousands of steps), seed 3 0.493 (peak 0.580 at 1500, still falling). With seed 1 (0.516) there is no consistent plateau; seed spread ~0.04.
