@@ -54,3 +54,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-27 — [exponent.py](projects/hack/README.md): settled h ~0.55 for erosion exponent 0.3/0.5/0.7 (tentative); [entry](entries/2026-12-27.md).
 - 2026-12-28 — [long_m03.py](projects/hack/README.md): m=0.3 overshoots slowly, settles ~0.515 (one seed); [entry](entries/2026-12-28.md).
 - 2026-12-29 — [long_m03.py seeds 2, 3](projects/hack/README.md): no consistent m=0.3 plateau (end 0.533, 0.493); [entry](entries/2026-12-29.md).
+- 2026-12-30 — [average_m03.py](projects/hack/README.md): 8-seed mean for m=0.3 falls slowly (-0.013 over 2000 steps, ~2 se); [entry](entries/2026-12-30.md).
