@@ -33,3 +33,6 @@ Real output (200x200 grid, five seeds): h is 0.42-0.49 using all cells with A >=
 
 ## average_m03.py (2026-12-30)
 `python3 average_m03.py 60 8` (~9 min) runs m=0.3 for 4000 steps on 8 seeds and prints per-seed h(A>=10) plus mean and standard error at each mark. Real output: mean 0.530 (500), 0.534 (1500), 0.527 (2000), 0.520 (3000), 0.514 (4000), se ~0.006-0.012. Change 2000->4000: -0.013 (se 0.007), falling in 7/8 seeds. A slow drift, but seed-to-seed spread (0.49-0.55) is much larger.
+
+## average_m.py (2026-12-31)
+`python3 average_m.py 60 8 0.5` and `... 0.7` (about 8 min each, run in parallel). Same as average_m03.py but with m as an argument and marks at 1000-4000. Real output, mean h(A>=10) (se): m=0.5: 0.563 (0.005) at 1000, 0.568 at 2000, 0.567 at 3000, 0.565 at 4000; change 2000->4000 -0.003 (se 0.003), falling in 5/8 seeds. m=0.7: 0.578 (0.008), 0.574, 0.574, 0.575; change +0.001 (se 0.003), falling in 4/8. Neither drifts, unlike m=0.3.
