@@ -39,3 +39,6 @@ Real output (200x200 grid, five seeds): h is 0.42-0.49 using all cells with A >=
 
 ## flowchange.py
 Snapshots D8 receivers at steps 1000/2000/3000, erodes 100 more, and reports % of cells that changed (60x60, 4 seeds, ~10 min). Result: m=0.3: 5.77/3.01/1.29; m=0.5: 7.84/2.97/0.54; m=0.7: 5.37/0.69/0.09. Networks settle gradually; m=0.7 is nearly frozen by 3000.
+
+## flowchange_area.py (2027-01-02)
+`python3 flowchange_area.py 60 4 3000 0.3` (~3.5 min) bins receiver changes over 100 steps by drainage area at the snapshot. Real output: area 1: 174 of 7873 cells changed (2.21%, 93.5% of all changes); 2-9: 11 of 4233; 10-99: 1 of 1567; >=100: 0 of 727. Total 1.29%. The still-moving part of the network is ridge-top headwaters, not channels.

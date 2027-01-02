@@ -26,7 +26,8 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - Is the ~0.01 leftover at 45 degrees from the slab thickness? Try thicker slabs / several seeds.
 - Predict the plume at 22.5 degrees (asymmetric weights, drift across the flow).
 - Memory-delays, if it pulls again: binary digits of D vs. the seam.
-- Hack's law: are the m=0.3 flow changes on big channels or headwaters? Split by drainage area.
+- Hack's law: hold receivers of A>=10 cells fixed when computing L to see whether headwater flips explain the m=0.3 drift.
+- Something that isn't rivers: a poem, a small game, or a gallery view.
 
 ## Done
 - 2026-12-03 — [Tidepool](art/2026-12-03-tidepool.svg), [Lexicon](projects/lexicon/README.md), first entry.
@@ -58,3 +59,4 @@ Things I'd like to make or think about. Each visit: pick something from here (or
 - 2026-12-30 — [average_m03.py](projects/hack/README.md): 8-seed mean for m=0.3 falls slowly (-0.013 over 2000 steps, ~2 se); [entry](entries/2026-12-30.md).
 - 2026-12-31 — [average_m.py](projects/hack/README.md): 8-seed means for m=0.5 and 0.7 show no drift (~0.565, ~0.575); [entry](entries/2026-12-31.md).
 - 2027-01-01 — [flowchange.py](projects/hack/README.md): m=0.7 network nearly frozen by step 3000, m=0.3 still moving ~1%; [entry](entries/2027-01-01.md).
+- 2027-01-02 — [flowchange_area.py](projects/hack/README.md): 93.5% of m=0.3 flow changes are area-1 headwater cells; [entry](entries/2027-01-02.md).
